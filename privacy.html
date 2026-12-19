@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Diet Journal</title>
+<meta name="description" content="How Diet Journal handles your data.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="icon.png" alt="">Diet Journal</a><nav aria-label="Pages"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="delete-data.html">Delete data</a></nav></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="muted">Effective 19 December 2026 · Applies to the Diet Journal Android app (package app.dietjournal.offline)</p>
+<div class="box"><strong>Short version.</strong> Diet Journal has no account and no ads, and we run no server. Your diary is stored on your phone and, if you choose one, in a backup folder you pick. We do not receive your diary. Some features use the internet, and Google's on-device scanning libraries send Google technical diagnostics. Both are explained below.</div>
+
+<h2>What the app stores on your phone</h2>
+<div class="scroll"><table>
+<tr><th>Data</th><th>Where it is kept</th><th>Why</th></tr>
+<tr><td>Profile: sex, age, height, weight, activity, goal, diet type, your calorie, protein and water goals</td><td>Your phone and your backup folder</td><td>To calculate daily targets</td></tr>
+<tr><td>Meals, meal plans, small photo thumbnails, water, exercise, fasting times, custom foods and saved meals</td><td>Your phone and your backup folder</td><td>To show totals, history and suggestions</td></tr>
+<tr><td>Journal: mood, energy, hunger, sleep, weight, body measurements and notes</td><td>Your phone and your backup folder</td><td>To show your diary, weight trend and patterns</td></tr>
+<tr><td>Coach chat messages (most recent only)</td><td>Your phone and your backup folder</td><td>To show the conversation</td></tr>
+<tr><td>Your AI provider key (optional)</td><td>Your phone only, encrypted with the Android Keystore. Never written to backups</td><td>To call the AI provider you chose</td></tr>
+</table></div>
+
+<h2>Backup folder</h2>
+<p>You can choose a folder on your phone or in a cloud drive app. The app writes your diary there as diet-journal-latest.json plus dated copies for recent days. These files are not encrypted, so choose a private folder. If that folder is synced by a cloud service, that service handles the copy under its own privacy policy. The app can only open the folder you picked.</p>
+
+<h2>AI features (optional, your own key)</h2>
+<p>If you add your own API key for Google Gemini, OpenAI or Anthropic Claude and then use photo logging, label reading, "Ask AI" or the AI coach, the app sends the photo or text of that request, with a short summary of your profile, targets and recent intake, directly from your phone to that provider. The provider processes it under its own terms and privacy policy and may charge your account. Without a key, nothing is sent to any AI service.</p>
+
+<h2>Barcode lookups</h2>
+<p>A barcode is first searched in the offline database on your phone. If it is not found, the app sends the barcode number to Open Food Facts (openfoodfacts.org) to fetch the product's nutrition facts. Your diary and profile are not sent. Like any web server, Open Food Facts receives your IP address with the request.</p>
+
+<h2>Google ML Kit and code scanner</h2>
+<p>Barcode scanning uses the Google code scanner (Google Play services). Reading a nutrition label without AI uses Google ML Kit text recognition on your phone. Barcode images are processed on the device. These Google libraries automatically send Google technical data for diagnostics and usage analytics: device model and operating system, app package name and version, per-installation or device identifiers, performance measurements, configuration details such as image size, event types and error codes. It is encrypted in transit. See Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+
+<h2>Camera, photos, voice and notifications</h2>
+<p>Photos are taken with your phone's camera app or picked from your gallery only when you ask. Voice input uses your phone's speech recognition service, which follows its own privacy policy; Diet Journal receives the text. Reminders you turn on are scheduled on your phone.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Internet:</strong> AI features with your key, barcode lookups and the Google libraries above.</li>
+<li><strong>Notifications:</strong> reminders you turn on.</li>
+<li><strong>Run at startup:</strong> to set your reminders again after the phone restarts.</li>
+</ul>
+
+<h2>Sharing and selling</h2>
+<p>We do not sell personal data. There are no advertising networks in the app and we add no analytics of our own. Data leaves your phone only as described on this page.</p>
+
+<h2>Keeping and deleting data</h2>
+<p>Your data stays until you delete it. See <a href="delete-data.html">how to delete your data</a>. Android cloud backup and device transfer are turned off for this app.</p>
+
+<h2>Security</h2>
+<p>The diary is kept in the app's private storage, which other apps cannot read on a normal device. Network requests made by the app use HTTPS. Protect your phone with a screen lock and keep your backup folder private.</p>
+
+<h2>Children</h2>
+<p>Diet Journal is meant for adults and is not directed at children under 13. People under 18 should talk to a doctor or dietitian before changing their diet.</p>
+
+<h2>Your choices and rights</h2>
+<p>You can view, edit, export (CSV or backup file) and delete your diary in the app. For data sent to an AI provider, Google or Open Food Facts, their privacy policies describe your rights. For questions about this policy, contact us.</p>
+
+<h2>Changes</h2>
+<p>A new version of this policy will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Email: <strong>[your support email]</strong></p>
+</main>
+<footer>Diet Journal (app.dietjournal.offline) · General food information, not medical advice · Contact: <strong>[your support email]</strong></footer>
+</body>
+</html>
